@@ -116,7 +116,8 @@
   Agentic RAG &amp; multi-agent LLM workflows for enterprise search and automation.<br/><br/>
   <img src="https://img.shields.io/badge/LLMs-24292E?style=flat-square" alt="LLMs" />
   <img src="https://img.shields.io/badge/Python-24292E?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><br/>
-  <sub>Enterprise work &mdash; source is private</sub>
+  <a href="https://github.com/yash-3339/docflow-agents">View Repository →</a><br/>
+  <sub>Public demo: LangGraph multi-agent pipeline with an evaluation harness. Enterprise work is private.</sub>
 </td>
 <td align="center" width="33%">
   Autonomous robotics experiments on Duckietown with ROS-based perception &amp; control.<br/><br/>
