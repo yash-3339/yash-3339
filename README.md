@@ -116,22 +116,19 @@
   Agentic RAG &amp; multi-agent LLM workflows for enterprise search and automation.<br/><br/>
   <img src="https://img.shields.io/badge/LLMs-24292E?style=flat-square" alt="LLMs" />
   <img src="https://img.shields.io/badge/Python-24292E?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><br/>
-  <!-- TODO: replace # with the real repository URL once published -->
-  <a href="#">View Repository →</a>
+  <sub>Enterprise work &mdash; source is private</sub>
 </td>
 <td align="center" width="33%">
   Autonomous robotics experiments on Duckietown with ROS-based perception &amp; control.<br/><br/>
   <img src="https://img.shields.io/badge/ROS-24292E?style=flat-square&logo=ros&logoColor=white" alt="ROS" />
   <img src="https://img.shields.io/badge/Duckietown-24292E?style=flat-square" alt="Duckietown" /><br/><br/>
-  <!-- TODO: replace # with the real repository URL once published -->
-  <a href="#">View Repository →</a>
+  <a href="https://github.com/yash-3339/Ros_Teleop">View Repository →</a>
 </td>
 <td align="center" width="33%">
   Distributed data ingestion &amp; annotation pipelines for large-scale AI systems.<br/><br/>
   <img src="https://img.shields.io/badge/Pandas-24292E?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Data_Annotation-24292E?style=flat-square" alt="Data Annotation" /><br/><br/>
-  <!-- TODO: replace # with the real repository URL once published -->
-  <a href="#">View Repository →</a>
+  <sub>Enterprise work &mdash; source is private</sub>
 </td>
 </tr>
 </table>
