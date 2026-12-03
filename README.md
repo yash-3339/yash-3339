@@ -7,9 +7,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=C9D1D9&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+Schneider+Electric;Databricks+Certified+GenAI+Engineer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=24292E&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+Schneider+Electric;Databricks+Certified+GenAI+Engineer" />
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=24292E&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+Schneider+Electric;Databricks+Certified+GenAI+Engineer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=C9D1D9&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+UST;Databricks+Certified+GenAI+Engineer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=24292E&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+UST;Databricks+Certified+GenAI+Engineer" />
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=24292E&background=00000000&center=true&vCenter=true&width=650&lines=AI+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;Enterprise+GenAI+%40+UST;Databricks+Certified+GenAI+Engineer" />
   </picture>
 </p>
 
@@ -31,9 +31,9 @@
 <!-- ==================== CURRENTLY BUILDING ==================== -->
 ### 🚀 Currently Building
 
-- 🧠 Multi-agent AI systems (**LangGraph**, **RAG**, Agentic AI) for enterprise search &amp; workflow automation
-- ☁️ Distributed data &amp; retrieval pipelines (**AWS**, **Databricks**, **OpenSearch**) at production scale
-- 🎓 Databricks Certified Generative AI Engineer Associate &amp; AWS Certified Cloud Practitioner
+- 🏥 Intelligent document processing, data extraction and **evaluation harnesses** for healthcare workflows at **UST**
+- 🧠 Multi-agent AI systems (**LangGraph**, **RAG**, Agentic AI) — previously the Enterprise Sales Assistant and an autonomous AI code reviewer at **Schneider Electric**
+- 🎓 Certified: Databricks Generative AI Engineer Associate · Claude Certified Architect – Professional · AWS Cloud Practitioner
 
 <br/>
 
